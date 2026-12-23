@@ -20,6 +20,9 @@ Collection of extra packages that implement some useful features that are missin
 
 </div>
 
+> [!WARNING]
+> **Deprecated.** This module is archived and gets no more releases. Its queue and sorted slices live on in
+> [`gravitton/container`](https://github.com/gravitton/container), as `Deque` and `Set`; the rest has no successor there.
 
 ## Features
 
